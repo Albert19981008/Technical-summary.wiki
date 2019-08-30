@@ -118,4 +118,7 @@
 
 ![](images/MVN1.png)  
 
-3. 如果使用idea 需要在preferences中配置一下
+3. 如果使用idea 需要在preferences中配置一下，使用新改的settings.xml，如下图  
+
+![](images/IDEAMVN1.png)  
+
