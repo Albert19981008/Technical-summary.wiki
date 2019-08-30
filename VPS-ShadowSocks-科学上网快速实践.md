@@ -114,6 +114,8 @@
 
 1. 像（四）一样，查看本地的sock5监听地址端口  
 
-2. 找到maven的 settings.xml 加入关于代理的设置，向上面一样写好端口地址
+2. 找到maven的 settings.xml 加入关于代理的设置(复制一份再改是比较保险的方法)，向上面一样写好端口地址，如下图  
 
+![](images/MVN1.png)  
 
+3. 如果使用idea 需要在preferences中配置一下
