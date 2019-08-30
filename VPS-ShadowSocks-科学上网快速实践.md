@@ -122,3 +122,6 @@
 
 ![](images/IDEAMVN1.png)  
 
+
+## 六、使用google bbr加速代理
+后续补充
