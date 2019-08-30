@@ -11,7 +11,9 @@
 ![](images/VPS2.png)
 
 
-4. 这个页面可以看到部署的服务器信息（一会会频繁的用到 IP 密码等）
+4. 这个页面可以看到部署的服务器信息（等下
+***
+会频繁的用到 IP 密码等）
 
 ![](images/VPS3.png)
 
@@ -22,10 +24,10 @@
 ![](images/SSH1.png)
 
 
+***
+
 2. 服务端运行下面几行
 
 * yum install m2crypto python-setuptools
 * easy_install pip
 * pip install shadowsocks
-
-
