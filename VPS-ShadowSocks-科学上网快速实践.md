@@ -107,4 +107,13 @@
    alias setproxy="export ALL_PROXY=socks5://127.0.0.1:1086"
    alias unsetproxy="unset ALL_PROXY"
    alias ip="curl -i http://ip.cn"
-   ```
+   ```  
+  
+## 五、maven 挂代理实现加速
+下载maven依赖经常会很慢，我们同样可以通过让maven走代理实现加速(Maven 另一种加速方法是换为国内的源，这里先不讨论)，方法如下：  
+
+1. 像（四）一样，查看本地的sock5监听地址端口  
+
+2. 找到maven的 settings.xml 加入关于代理的设置，向上面一样写好端口地址
+
+
