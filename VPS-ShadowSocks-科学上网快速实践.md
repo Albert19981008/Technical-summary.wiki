@@ -123,5 +123,29 @@
 ![](images/IDEAMVN1.png)  
 
 
-## 六、使用google bbr加速代理
-后续补充
+## 六、使用google bbr加速代理  
+
+bbr可以显著的提高代理速度，但是需要服务端内核版本 >= 4.9.0 才行  
+
+1. 使用如下命令，查看内核版本  
+   `uname -r`
+2. 内核版本 < 4.9.0 的需要更新内核
+   ```
+   rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
+   rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm
+   yum --enablerepo=elrepo-kernel install kernel-ml -y
+   ```  
+3. 检查内核版本，执行 `rpm -qa | grep kernel`，观察有没有 >= 4.9.0 的  
+
+4. 启动 >= 4.9.0 的内核并重启
+   ```
+   grub2-set-default 1
+   shutdown -r now
+   ```  
+5. 重新连接服务端，并执行 `uname -r` 查看是否 >= 4.9.0 的内核已经生效  
+6. 安装 google bbr 
+   ```
+   echo 'net.core.default_qdisc=fq' | sudo tee -a /etc/sysctl.conf
+   echo 'net.ipv4.tcp_congestion_control=bbr' | sudo tee -a /etc/sysctl.conf
+   sysctl -p
+   ```  
