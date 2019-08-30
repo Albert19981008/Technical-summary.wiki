@@ -85,6 +85,8 @@
 
 ## 三、客户端连接
 1. 去 [shadowsocks](https://github.com/shadowsocks) 下载对应系统的最新客户端版本, 或者mac端有 homebrew 的可以终端直接执行  
-   `brew cask install shadowsocksx-ng` 
-2. 启动shadowsocks客户端，进入服务端配置，填写服务器IP、上面自己设定的端口号、密码、以及加密方式，如下图
-![](images/SSClient1.png)
+   `brew cask install shadowsocksx-ng`  
+ 
+2. 启动shadowsocks客户端，进入服务端配置，填写服务器IP、上面自己设定的端口号、密码、以及加密方式，如下图  
+
+![](images/SSClient1.png)  
