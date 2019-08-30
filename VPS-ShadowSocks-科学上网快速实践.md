@@ -27,6 +27,6 @@
 
 2. 服务端运行下面几行
 
-   `yum install m2crypto python-setuptools  
-   easy_install pip  
-   pip install shadowsocks`  
+   `yum install m2crypto python-setuptools   
+   easy_install pip   
+   pip install shadowsocks`   
