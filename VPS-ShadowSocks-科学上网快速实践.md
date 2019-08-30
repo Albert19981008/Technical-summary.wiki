@@ -62,3 +62,24 @@
       firewall-cmd --permanent --add-service=ss
       firewall-cmd --reload
    ```
+7. 配置启动脚本，执行
+   `vi  /etc/systemd/system/shadowsocks.service` 
+8. vim中写入
+   ```
+   [Unit]
+   Description=Shadowsocks
+
+   [Service]
+   TimeoutStartSec=0
+   ExecStart=/usr/bin/ssserver -c /etc/shadowsocks.json
+
+   [Install]
+   WantedBy=multi-user.target
+   ```
+9. 以下命令可以启动服务
+   ```
+   systemctl enable shadowsocks  # 启用服务
+   systemctl start shadowsocks   # 启动服务
+   systemctl stop shadowsocks   # 停止服务
+   ```
+
