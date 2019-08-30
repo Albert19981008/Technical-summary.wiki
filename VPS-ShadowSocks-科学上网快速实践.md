@@ -94,4 +94,17 @@
 3. 启动shadowsocks代理即可，浏览器已经可以正确的科学上网了。后面开始，是针对科学上网的优化。
 
 ## 四、Mac终端实现科学上网
-1. 利用终端安装一写东西的时候可能会比较缓慢，因为源在国外，而终端默认不会经过shadowsocks代理，首先查看shadowsocks的本地监听，如下图
+1. 利用终端安装一写东西的时候可能会比较缓慢，因为源在国外，而终端默认不会经过shadowsocks代理，首先查看shadowsocks的本地监听，如下图  
+
+![](images/SSClient2.png)  
+
+2. 记下端口号(我这是1086)，如果想现在生效可以终端直接运行  
+
+   `export ALL_PROXY=socks5://127.0.0.1:1086`  
+
+3. 如果想方便的开始和取消，则可在.zshrc或者.bashrc中添加alias，后面直接键入命令就可开启代理、取消代理、查看ip
+   ```
+   alias setproxy="export ALL_PROXY=socks5://127.0.0.1:1086"
+   alias unsetproxy="unset ALL_PROXY"
+   alias ip="curl -i http://ip.cn"
+   ```
