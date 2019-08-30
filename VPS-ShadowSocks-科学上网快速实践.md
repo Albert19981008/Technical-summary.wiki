@@ -55,8 +55,10 @@
       systemctl start firewalld
    ```
 
-6. 开启防火墙对应的端口，执行
+6. 开启防火墙对应的端口，(把--add-port后面的数字换成上面你设置的端口号)执行
    ```
+      firewall-cmd --permanent --zone=public --add-port=1998/tcp
+      firewall-cmd --reload
       firewall-cmd --permanent --add-service=ss
       firewall-cmd --reload
    ```
