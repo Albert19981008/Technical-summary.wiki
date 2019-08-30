@@ -20,3 +20,12 @@
 1. 使用mac终端的ssh 连接服务器(Win 平台使用Xshell即可)，终端输入 ssh root@上面服务器的IP，并输入密码，下图说明连接成功
 
 ![](images/SSH1.png)
+
+
+2. 服务端运行下面几行
+
+* yum install m2crypto python-setuptools
+* easy_install pip
+* pip install shadowsocks
+
+
