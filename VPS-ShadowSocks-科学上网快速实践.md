@@ -83,3 +83,6 @@
    systemctl stop shadowsocks   # 停止服务
    ```
 
+## 三、客户端连接
+1. 去 [shadowsocks](https://github.com/shadowsocks) 下载对应系统的最新客户端版本, 或者mac端有homebrew可以终端直接执行  
+   `brew cask install shadowsocksx-ng` 
