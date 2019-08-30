@@ -155,8 +155,8 @@ bbr可以显著的提高代理速度，但是需要服务端内核版本 >= 4.9.
    sysctl -n net.ipv4.tcp_congestion_control
    lsmod | grep bbr
    ```  
-   第一句应该提示 "net.ipv4.tcp_available_congestion_control = bbr cubic reno"
-   第二句应该提示 "bbr"
+   第一句应该提示 "net.ipv4.tcp_available_congestion_control = bbr cubic reno"  
+   第二句应该提示 "bbr"  
    第三句返回值应该有tcp_bbr  
 
 8. 重新执行（二、9）中的命令 客户端再去连接速度应该有提升
