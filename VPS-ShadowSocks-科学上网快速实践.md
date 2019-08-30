@@ -36,6 +36,6 @@
 
 3. 配置服务器参数，服务端运行创建配置参数的json
 
-  `vi  /etc/shadowsocks.json`  
+   `vi  /etc/shadowsocks.json`  
 
 4. 在vim里写下插入json:
