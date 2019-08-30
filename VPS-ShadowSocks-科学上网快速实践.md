@@ -3,6 +3,7 @@
 我用的是 www.vultr.com 这个，其他VPS按需配置也可
 1. 先用邮箱注册，然后支付宝冲个10刀，现在好像活动会送50刀，这60刀就够用一年的了，只是科学上网的话，随便买个5刀一个月的服务器就够了
 2. 地点选日本或者新加坡会比较快，Server Type选的 centOS 7x64 即可，具体配置如下就可以点 deplay now了
+
 ![](images/VPS1.png)
 
 3. 这个页面可以看到现在部署的服务器
@@ -16,4 +17,6 @@
 
 ## 二、服务端装 Shadowsocks 
 
-1. 使用mac终端的ssh 连接服务器(Win 平台使用Xshell即可)，终端输入 ssh root@上面服务器的IP，如下图
+1. 使用mac终端的ssh 连接服务器(Win 平台使用Xshell即可)，终端输入 ssh root@上面服务器的IP，并输入密码，下图说明连接成功
+
+![](images/SSH1.png)
