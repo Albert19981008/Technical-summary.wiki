@@ -38,13 +38,13 @@
 
    `vi  /etc/shadowsocks.json`  
 
-4. 在vim里写下插入json:
+4. 在vim里写下插入json , server字段填写之前的IP Address, server_port换成后续客户端连接需要的端口号（随便写个即可）, password换成后续客户端连接需要的密码（随意换）:
    ```
      {
-        "server":"0.0.0.0",
-        "server_port":2082,  
+        "server":"x.x.x.x",
+        "server_port":1998,  
         "local_port":1080, 
-        "password":"yourpass",  
+        "password":"password",  
         "timeout":600, 
         "method":"rc4-md5" 
      }
