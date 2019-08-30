@@ -49,3 +49,14 @@
         "method":"rc4-md5" 
      }
    ```
+5. 设置防火墙，执行  
+   ```
+      yum install firewalld
+      systemctl start firewalld
+   ```
+
+6. 开启防火墙对应的端口，执行
+   ```
+      firewall-cmd --permanent --add-service=ss
+      firewall-cmd --reload
+   ```
