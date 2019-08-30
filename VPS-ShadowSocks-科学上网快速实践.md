@@ -28,14 +28,24 @@
 
 2. 服务端运行下面几行，安装 Shadowsocks
 
-   `yum install m2crypto python-setuptools`  
-
-   `easy_install pip`  
-
-   `pip install shadowsocks`   
+   ```
+   yum install m2crypto python-setuptools
+   easy_install pip
+   pip install shadowsocks
+   ```  
 
 3. 配置服务器参数，服务端运行创建配置参数的json
 
    `vi  /etc/shadowsocks.json`  
 
 4. 在vim里写下插入json:
+   ```
+     {
+        "server":"0.0.0.0",
+        "server_port":2082,  
+        "local_port":1080, 
+        "password":"yourpass",  
+        "timeout":600, 
+        "method":"rc4-md5" 
+     }
+   ```
