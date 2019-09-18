@@ -59,8 +59,6 @@
    ```
       firewall-cmd --permanent --zone=public --add-port=1998/tcp
       firewall-cmd --reload
-      firewall-cmd --permanent --add-service=ss
-      firewall-cmd --reload
    ```
 7. 配置启动脚本，执行
    `vi  /etc/systemd/system/shadowsocks.service` 
